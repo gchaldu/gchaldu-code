@@ -22,7 +22,7 @@ public class AgentCli implements Callable<Integer> {
     @Override
     public Integer call() {
         if (prompt == null) {
-            System.out.println("Todavía no hay modo interactivo. Probá: agent\"hola\"");
+            System.out.println("Todavía no hay modo interactivo. Probá: agent \"hola\"");
             return 0;
         }
         System.out.println("Recibí: " + prompt);
